@@ -1,0 +1,97 @@
+.login-layout {
+  display: flex;
+  align-items: center;
+  justify-content: center;
+  min-height: calc(100vh - 120px);
+  padding: 24px 0 56px;
+}
+
+.login-card {
+  width: min(100%, 480px);
+  padding: 34px;
+}
+
+.login-card__header {
+  text-align: center;
+  margin-bottom: 28px;
+}
+
+.login-card__header h1 {
+  margin: 16px 0 10px;
+  font-size: 2rem;
+}
+
+.login-card__header p {
+  margin: 0;
+  color: var(--muted);
+  line-height: 1.8;
+}
+
+.login-form {
+  display: grid;
+  gap: 18px;
+}
+
+.input-group {
+  display: grid;
+  gap: 8px;
+}
+
+.input-group label {
+  font-weight: 700;
+}
+
+.input-group input {
+  width: 100%;
+  padding: 15px 16px;
+  border-radius: 14px;
+  border: 1px solid rgba(15, 23, 42, 0.12);
+  background: rgba(255, 255, 255, 0.9);
+  outline: none;
+  transition: border-color 0.25s ease, box-shadow 0.25s ease;
+}
+
+.input-group input:focus {
+  border-color: rgba(37, 99, 235, 0.5);
+  box-shadow: 0 0 0 4px rgba(37, 99, 235, 0.12);
+}
+
+.login-card__actions-top {
+  display: flex;
+  justify-content: flex-start;
+}
+
+.login-card__actions-top a,
+.login-links a {
+  color: var(--accent);
+  font-weight: 700;
+}
+
+.login-btn {
+  width: 100%;
+  padding: 15px 18px;
+}
+
+.login-links {
+  display: flex;
+  align-items: center;
+  justify-content: space-between;
+  gap: 12px;
+  margin-top: 22px;
+}
+
+@media (max-width: 640px) {
+  .login-layout {
+    min-height: auto;
+    padding: 12px 0 40px;
+  }
+
+  .login-card {
+    padding: 24px 18px;
+  }
+
+  .login-links {
+    flex-direction: column;
+    align-items: flex-start;
+  }
+}
