@@ -21,7 +21,7 @@ export default function Header({ compact = false }) {
         <Link className="site-brand" to="/" onClick={closeMenu}>
           <img
             className="site-brand__logo"
-            src="Project_iPhone/images/eb117adfa888f977a9fa9e45d9a590cd.jpg"
+            src="/images/eb117adfa888f977a9fa9e45d9a590cd.jpg"
             alt="iPhone Mobile"
           />
           <div>

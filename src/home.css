@@ -1,6 +1,6 @@
 .home-page {
   overflow: hidden;
-  background-image: url("Project_iPhone/images/phone.jpg");
+  background-image: url("/images/phone.jpg");
   background-size: cover;
 }
 
